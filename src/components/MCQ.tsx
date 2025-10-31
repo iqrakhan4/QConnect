@@ -193,7 +193,7 @@ const MCQ = ({
 
             <div className="space-y-3">
               <AnimatePresence mode="wait">
-                {data?.options?.split("-").map((option: any, index: any) => {
+                {data?.options?.split("$$").map((option: any, index: any) => {
                   const optionLabels = ["A", "B", "C", "D"];
                   const isSelected = selectedOption === option;
                   const isCorrectOption = option === data.correctOption;

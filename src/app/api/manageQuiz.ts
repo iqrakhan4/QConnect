@@ -39,7 +39,7 @@ export async function generateQuestion(state: string, topicId: string) {
   const q = await db.question.create({
     data: {
       questionText: res.questionText,
-      options: res.options.join("-"),
+      options: res.options.join("$$"),
       correctOption: res.correctOption,
       topicId: topicId,
     },
